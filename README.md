@@ -2,7 +2,7 @@
 
 تطبيق أندرويد لإدارة أوردرات معمل Cake Bear (المقطم، القاهرة): الأوردرات، العملاء، والصلاحيات.
 
-**التحميل / Download:** [Cake Bear v1.7](https://github.com/cakebear-eg/cake-bear-app/releases/latest)
+**التحميل / Download:** [Cake Bear v1.8](https://github.com/cakebear-eg/cake-bear-app/releases/latest)
 
 صفحة التحميل: https://cakebear-eg.github.io/cake-bear-app/
 
@@ -16,7 +16,7 @@
 
 ## الملف / File
 
-- `CakeBear-v1.7.apk` - 316,351 bytes
-- SHA-256: `b0d1f81d964175aa54fb135dfe18dbefe1c2e128f9abe73d27ab168f1da30770`
+- `CakeBear-v1.8.apk` - 316,351 bytes
+- SHA-256: `1383a8c88667200e74026582a9215214841bf9f0e070cdd9d06b207810f6b1d7`
 
 Android only. The app is not on Google Play; this repository is the official download.
