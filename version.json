@@ -1,1 +1,6 @@
-{"versionCode":10,"versionName":"1.9","url":"https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.9/CakeBear-v1.9.apk","notes":"زرار الرجوع بقى يخرج من التطبيق بدل ما يعمل ريفريش للصفحة. مفيش أي إعادة تحميل عند الرجوع خلاص."}
+{
+  "versionCode": 11,
+  "versionName": "1.10",
+  "url": "https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.10/CakeBear-v1.10.apk",
+  "notes": "التطبيق بقى يحدّث نفسه لما ترجع له بعد فترة، من غير ما تقفله وتفتحه. وبيستنى لحد ما تخلص أي شغل مفتوح."
+}
