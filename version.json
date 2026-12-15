@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "url": "https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.12/CakeBear-v1.12.apk",
-  "notes": "التطبيق بقى بيحمّل الصفحة من السيرفر كل مرة تفتحه، فبتشوف آخر نسخة على طول. ولما تقفل التطبيق بيتقفل فعلًا، وأول ما تفتحه بيبدأ من جديد."
+  "versionCode": 14,
+  "versionName": "1.13",
+  "url": "https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.13/CakeBear-v1.13.apk",
+  "notes": "زرار الخروج بقى شغال: أول دوسة بتطلعلك «اضغط مرة أخرى للخروج»، والدوسة التانية بتخرج من التطبيق."
 }
