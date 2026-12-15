@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "url": "https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.11/CakeBear-v1.11.apk",
-  "notes": "شيلنا التحديث التلقائي عند الرجوع للتطبيق لأنه كان بيعمل شاشة بيضا. التطبيق رجع مستقر زي الأول، والرجوع بيقفل عادي."
+  "versionCode": 13,
+  "versionName": "1.12",
+  "url": "https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.12/CakeBear-v1.12.apk",
+  "notes": "التطبيق بقى بيحمّل الصفحة من السيرفر كل مرة تفتحه، فبتشوف آخر نسخة على طول. ولما تقفل التطبيق بيتقفل فعلًا، وأول ما تفتحه بيبدأ من جديد."
 }
