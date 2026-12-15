@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "url": "https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.14/CakeBear-v1.14.apk",
-  "notes": "زرار الخروج بقى مضمون: أول دوسة بتطلعلك «اضغط مرة أخرى للخروج»، والتانية بتخرج. وكمان بنبين إصدار التطبيق عند الفتح عشان نتأكد إنك على النسخة الجديدة."
+  "versionCode": 17,
+  "versionName": "1.16",
+  "url": "https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.16/CakeBear-v1.16.apk",
+  "notes": "زرار الرجوع بقى يمشي خطوة خطوة: الصورة، بعدها الأوردر، بعدها صفحة الأوردرات، وبعد كده «اضغط مرة أخرى للخروج»، وبعدها خروج."
 }
