@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
 <title>Cake Bear | تحميل التطبيق</title>
 <style>
   :root { color-scheme: light dark; }
@@ -20,11 +21,12 @@
   a.btn {
     display: block; width: 100%; padding: 20px 16px;
     background: #b5651d; color: #fff; text-decoration: none;
-    font-size: 21px; font-weight: 700; border-radius: 16px;
+    font-size: 20px; font-weight: 700; border-radius: 16px;
     box-shadow: 0 6px 18px rgba(181,101,29,.28);
   }
   a.btn:active { transform: translateY(1px); }
-  .ver { font-size: 14px; color: #7a6555; margin: 12px 0 30px; }
+  .ver { font-size: 15px; font-weight: 700; color: #3d2b20; margin: 14px 0 4px; direction: ltr; }
+  .file { font-size: 13px; color: #7a6555; margin: 0 0 28px; direction: ltr; word-break: break-all; }
   .steps { text-align: right; background: #fff; border: 1px solid #efe2d5; border-radius: 14px; padding: 16px 18px; }
   .steps h2 { font-size: 15px; margin: 0 0 10px; color: #b5651d; }
   .steps p { font-size: 15px; line-height: 1.75; margin: 0 0 8px; }
@@ -38,16 +40,47 @@
   <h1>Cake Bear</h1>
   <p class="tag">تطبيق إدارة أوردرات المعمل</p>
 
-  <a class="btn" href="https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.14/CakeBear-v1.14.apk">تحميل التطبيق</a>
-  <p class="ver">الإصدار ١٫١٤ · أندرويد</p>
+  <a class="btn" id="dl" href="https://github.com/cakebear-eg/cake-bear-app/releases/download/v1.14/CakeBear-v1.14.apk">تحميل الإصدار 1.14 — بناء 15</a>
+  <p class="ver" id="ver">الإصدار 1.14 · بناء 15</p>
+  <p class="file" id="file">CakeBear-v1.14.apk</p>
 
   <div class="steps">
     <h2>طريقة التثبيت</h2>
     <p>١. حمّل الملف وافتحه، ولو المتصفح قال إن التثبيت من المتصفح مش مسموح، اسمح بيه من الإعدادات.</p>
     <p>٢. لو ظهر تحذير Play Protect، ده طبيعي لأن التطبيق مش على جوجل بلاي، اضغط «تثبيت على أي حال».</p>
+    <p>٣. لو التطبيق القديم مفتوح، اقفله قبل التسطيب.</p>
   </div>
 
-  <p class="en">Cake Bear app v1.14 for Android. Download the file, allow installs from your browser, and tap "Install anyway" if Play Protect warns you.</p>
+  <p class="en" id="en">Cake Bear app v1.14 (build 15) for Android. Download the file, allow installs from your browser, and tap "Install anyway" if Play Protect warns you.</p>
 </main>
+<script>
+(function () {
+  var URL_JSON = 'https://raw.githubusercontent.com/cakebear-eg/cake-bear-app/main/version.json';
+  var btn = document.getElementById('dl');
+  var ver = document.getElementById('ver');
+  var file = document.getElementById('file');
+  var en = document.getElementById('en');
+  function show(name, code, url) {
+    if (url) btn.href = url;
+    btn.textContent = 'تحميل الإصدار ' + name + ' — بناء ' + code;
+    ver.textContent = 'الإصدار ' + name + ' · بناء ' + code;
+    file.textContent = url ? url.split('/').pop() : '';
+    en.textContent = 'Cake Bear app v' + name + ' (build ' + code + ') for Android. Download the file, allow installs from your browser, and tap "Install anyway" if Play Protect warns you.';
+  }
+  try {
+    var x = new XMLHttpRequest();
+    x.open('GET', URL_JSON + '?t=' + Date.now(), true);
+    x.timeout = 6000;
+    x.onload = function () {
+      try {
+        if (x.status !== 200) return;
+        var d = JSON.parse(x.responseText);
+        if (d && d.versionName && d.versionCode) show(d.versionName, d.versionCode, d.url);
+      } catch (e) { }
+    };
+    x.send();
+  } catch (e) { }
+})();
+</script>
 </body>
 </html>
